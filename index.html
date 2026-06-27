@@ -1,11 +1,61 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh">
 <head>
-    <meta charset="utf-8">
-    <title>我的个人主页</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的小空间</title>
+    <style>
+        /* 这里写样式，让网页变漂亮 */
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .card {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+        }
+        h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        p { font-size: 1.2rem; opacity: 0.9; }
+        button {
+            margin-top: 20px;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 50px;
+            background: white;
+            color: #764ba2;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        button:hover {
+            transform: scale(1.05); /* 鼠标悬停时按钮放大 */
+        }
+    </style>
 </head>
 <body>
-    <h1>🚀 你好，世界！</h1>
-    <p>这是我的GitHub个人网页。</p>
+    <div class="card">
+        <h1>👋 你好，我是 <span id="name">你的名字</span></h1>
+        <p>欢迎来到我的小网页！</p>
+        <button onclick="sayHello()">点我打个招呼</button>
+    </div>
+
+    <script>
+        // 这里写交互逻辑
+        function sayHello() {
+            alert('🎉 嗨！很高兴见到你！');
+            document.getElementById('name').style.color = '#ffd700';
+        }
+    </script>
 </body>
 </html>
